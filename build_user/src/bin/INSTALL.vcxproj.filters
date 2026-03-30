@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\CMakeFiles\979afe13bcb754e7524624c2cab07cee\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{F34E2CA7-5994-37A4-9BC2-A5D02A6EC89C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

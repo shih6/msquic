@@ -1,0 +1,581 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:42 (project)"
+    message: |
+      The system is: Windows - 10.0.22621.0 - AMD64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:42 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+      鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:39銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\3.29.2\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdC.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\3.29.2\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\3.29.2\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.60
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/3.29.2/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:42 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+      鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:40銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\3.29.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdCXX.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\3.29.2\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\3.29.2\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.64
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/3.29.2/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:64 (try_compile)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:42 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-akpsqf"
+      binary: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-akpsqf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-akpsqf'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_3daaf.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+        鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:41銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-akpsqf\\cmTC_3daaf.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_3daaf.dir\\Debug\\鈥濄€?
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-akpsqf\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_3daaf.dir\\Debug\\cmTC_3daaf.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_3daaf.dir\\Debug\\cmTC_3daaf.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_3daaf.dir\\Debug\\cmTC_3daaf.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3daaf.dir\\Debug\\\\" /Fd"cmTC_3daaf.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Strawberry\\c\\share\\cmake-3.29\\Modules\\CMakeCCompilerABI.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35222 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_3daaf.dir\\Debug\\\\" /Fd"cmTC_3daaf.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "C:\\Strawberry\\c\\share\\cmake-3.29\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-akpsqf\\Debug\\cmTC_3daaf.exe" /INCREMENTAL /ILK:"cmTC_3daaf.dir\\Debug\\cmTC_3daaf.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-akpsqf/Debug/cmTC_3daaf.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-akpsqf/Debug/cmTC_3daaf.lib" /MACHINE:X64  /machine:x64 cmTC_3daaf.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_3daaf.vcxproj -> F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-akpsqf\\Debug\\cmTC_3daaf.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_3daaf.dir\\Debug\\cmTC_3daaf.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_3daaf.dir\\Debug\\cmTC_3daaf.tlog\\cmTC_3daaf.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-akpsqf\\cmTC_3daaf.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.58
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:170 (message)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:42 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:207 (cmake_determine_linker_id)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:42 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35222.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:64 (try_compile)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:42 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0rydeu"
+      binary: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0rydeu"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0rydeu'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c3126.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+        鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:42銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0rydeu\\cmTC_c3126.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_c3126.dir\\Debug\\鈥濄€?
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0rydeu\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_c3126.dir\\Debug\\cmTC_c3126.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_c3126.dir\\Debug\\cmTC_c3126.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_c3126.dir\\Debug\\cmTC_c3126.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c3126.dir\\Debug\\\\" /Fd"cmTC_c3126.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Strawberry\\c\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35222 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_c3126.dir\\Debug\\\\" /Fd"cmTC_c3126.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TP /errorReport:queue "C:\\Strawberry\\c\\share\\cmake-3.29\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0rydeu\\Debug\\cmTC_c3126.exe" /INCREMENTAL /ILK:"cmTC_c3126.dir\\Debug\\cmTC_c3126.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0rydeu/Debug/cmTC_c3126.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0rydeu/Debug/cmTC_c3126.lib" /MACHINE:X64  /machine:x64 cmTC_c3126.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_c3126.vcxproj -> F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0rydeu\\Debug\\cmTC_c3126.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_c3126.dir\\Debug\\cmTC_c3126.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_c3126.dir\\Debug\\cmTC_c3126.tlog\\cmTC_c3126.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0rydeu\\cmTC_c3126.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.59
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:170 (message)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:42 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeDetermineCompilerABI.cmake:207 (cmake_determine_linker_id)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:42 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35222.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:215 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAS_SPECTRE"
+    directories:
+      source: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-7ny9nf"
+      binary: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-7ny9nf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64 /FORCE:PGOREPRO /SOURCELINK:\"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json\""
+    buildResult:
+      variable: "HAS_SPECTRE"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-7ny9nf'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_bfcbb.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+        鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:47銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-7ny9nf\\cmTC_bfcbb.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_bfcbb.dir\\Debug\\鈥濄€?
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets(511,5): error MSB8040: 姝ら」鐩渶瑕佺紦瑙ｄ簡 Spectre 婕忔礊鐨勫簱銆備粠 Visual Studio 瀹夎绋嬪簭(鍗曚釜缁勪欢閫夐」鍗?涓烘鍦ㄤ娇鐢ㄧ殑浠讳綍宸ュ叿闆嗗拰浣撶郴缁撴瀯瀹夎瀹冧滑銆備簡瑙ｈ缁嗕俊鎭? https://aka.ms/Ofhn4c [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-7ny9nf\\cmTC_bfcbb.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-7ny9nf\\cmTC_bfcbb.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-7ny9nf\\cmTC_bfcbb.vcxproj鈥?榛樿鐩爣) (1) ->
+        (PrepareForBuild 鐩爣) -> 
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppBuild.targets(511,5): error MSB8040: 姝ら」鐩渶瑕佺紦瑙ｄ簡 Spectre 婕忔礊鐨勫簱銆備粠 Visual Studio 瀹夎绋嬪簭(鍗曚釜缁勪欢閫夐」鍗?涓烘鍦ㄤ娇鐢ㄧ殑浠讳綍宸ュ叿闆嗗拰浣撶郴缁撴瀯瀹夎瀹冧滑銆備簡瑙ｈ缁嗕俊鎭? https://aka.ms/Ofhn4c [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-7ny9nf\\cmTC_bfcbb.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.11
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "CMakeLists.txt:221 (check_c_compiler_flag)"
+    checks:
+      - "Performing Test HAS_GUARDCF"
+    directories:
+      source: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0qe7wy"
+      binary: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0qe7wy"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64 /FORCE:PGOREPRO /SOURCELINK:\"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json\""
+    buildResult:
+      variable: "HAS_GUARDCF"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0qe7wy'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_04288.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+        鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:47銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\cmTC_04288.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_04288.dir\\Debug\\鈥濄€?
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_04288.dir\\Debug\\cmTC_04288.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_04288.dir\\Debug\\cmTC_04288.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_04288.dir\\Debug\\cmTC_04288.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_GUARDCF /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /guard:cf /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_04288.dir\\Debug\\\\" /Fd"cmTC_04288.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\src.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35222 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D HAS_GUARDCF /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MDd /GS /guard:cf /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_04288.dir\\Debug\\\\" /Fd"cmTC_04288.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\src.c"
+          src.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\Debug\\cmTC_04288.exe" /INCREMENTAL /ILK:"cmTC_04288.dir\\Debug\\cmTC_04288.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0qe7wy/Debug/cmTC_04288.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-0qe7wy/Debug/cmTC_04288.lib" /MACHINE:X64 /guard:cf  /machine:x64 /FORCE:PGOREPRO /SOURCELINK:F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json cmTC_04288.dir\\Debug\\src.obj
+        LINK : warning LNK4075: 蹇界暐鈥?INCREMENTAL鈥?鐢变簬鈥?FORCE鈥濊鑼? [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\cmTC_04288.vcxproj]
+          cmTC_04288.vcxproj -> F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\Debug\\cmTC_04288.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_04288.dir\\Debug\\cmTC_04288.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_04288.dir\\Debug\\cmTC_04288.tlog\\cmTC_04288.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\cmTC_04288.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+        
+        鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\cmTC_04288.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : warning LNK4075: 蹇界暐鈥?INCREMENTAL鈥?鐢变簬鈥?FORCE鈥濊鑼? [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-0qe7wy\\cmTC_04288.vcxproj]
+        
+            1 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.55
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CheckCSourceCompiles.cmake:52 (cmake_check_source_compiles)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/FindThreads.cmake:97 (CHECK_C_SOURCE_COMPILES)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "src/inc/CMakeLists.txt:31 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-m3dvtl"
+      binary: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-m3dvtl"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64 /FORCE:PGOREPRO /SOURCELINK:\"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json\""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-m3dvtl'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_cf13e.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+        鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:48銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\cmTC_cf13e.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_cf13e.dir\\Debug\\鈥濄€?
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_cf13e.dir\\Debug\\cmTC_cf13e.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_cf13e.dir\\Debug\\cmTC_cf13e.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_cf13e.dir\\Debug\\cmTC_cf13e.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_cf13e.dir\\Debug\\\\" /Fd"cmTC_cf13e.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\src.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35222 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_cf13e.dir\\Debug\\\\" /Fd"cmTC_cf13e.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\src.c"
+          src.c
+        F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\src.c(1,10): error C1083: 鏃犳硶鎵撳紑鍖呮嫭鏂囦欢: 鈥減thread.h鈥? No such file or directory [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\cmTC_cf13e.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\cmTC_cf13e.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\cmTC_cf13e.vcxproj鈥?榛樿鐩爣) (1) ->
+        (ClCompile 鐩爣) -> 
+          F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\src.c(1,10): error C1083: 鏃犳硶鎵撳紑鍖呮嫭鏂囦欢: 鈥減thread.h鈥? No such file or directory [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-m3dvtl\\cmTC_cf13e.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.33
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "src/inc/CMakeLists.txt:31 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-bus7l1"
+      binary: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-bus7l1"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64 /FORCE:PGOREPRO /SOURCELINK:\"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json\""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-bus7l1'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_24ff4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+        鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:48銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_24ff4.dir\\Debug\\鈥濄€?
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_24ff4.dir\\Debug\\cmTC_24ff4.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_24ff4.dir\\Debug\\cmTC_24ff4.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_24ff4.dir\\Debug\\cmTC_24ff4.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_24ff4.dir\\Debug\\\\" /Fd"cmTC_24ff4.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\CheckFunctionExists.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35222 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_24ff4.dir\\Debug\\\\" /Fd"cmTC_24ff4.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\Debug\\cmTC_24ff4.exe" /INCREMENTAL /ILK:"cmTC_24ff4.dir\\Debug\\cmTC_24ff4.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-bus7l1/Debug/cmTC_24ff4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-bus7l1/Debug/cmTC_24ff4.lib" /MACHINE:X64  /machine:x64 /FORCE:PGOREPRO /SOURCELINK:F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json cmTC_24ff4.dir\\Debug\\CheckFunctionExists.obj
+        LINK : warning LNK4075: 蹇界暐鈥?INCREMENTAL鈥?鐢变簬鈥?FORCE鈥濊鑼? [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj]
+        LINK : fatal error LNK1181: 鏃犳硶鎵撳紑杈撳叆鏂囦欢鈥減threads.lib鈥?[F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : warning LNK4075: 蹇界暐鈥?INCREMENTAL鈥?鐢变簬鈥?FORCE鈥濊鑼? [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj]
+        
+        
+        鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : fatal error LNK1181: 鏃犳硶鎵撳紑杈撳叆鏂囦欢鈥減threads.lib鈥?[F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-bus7l1\\cmTC_24ff4.vcxproj]
+        
+            1 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.42
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/CheckLibraryExists.cmake:69 (try_compile)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/FindThreads.cmake:112 (CHECK_LIBRARY_EXISTS)"
+      - "C:/Strawberry/c/share/cmake-3.29/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "src/inc/CMakeLists.txt:31 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-630ofd"
+      binary: "F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-630ofd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64 /FORCE:PGOREPRO /SOURCELINK:\"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json\""
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-630ofd'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_53cc5.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.23+b0019275e
+        鐢熸垚鍚姩鏃堕棿涓?2026/3/30 01:05:49銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_53cc5.dir\\Debug\\鈥濄€?
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_53cc5.dir\\Debug\\cmTC_53cc5.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_53cc5.dir\\Debug\\cmTC_53cc5.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_53cc5.dir\\Debug\\cmTC_53cc5.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_53cc5.dir\\Debug\\\\" /Fd"cmTC_53cc5.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\CheckFunctionExists.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35222 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /Gm- /RTC1 /MTd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"cmTC_53cc5.dir\\Debug\\\\" /Fd"cmTC_53cc5.dir\\Debug\\vc143.pdb" /external:W1 /Gd /TC /errorReport:queue "F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\Debug\\cmTC_53cc5.exe" /INCREMENTAL /ILK:"cmTC_53cc5.dir\\Debug\\cmTC_53cc5.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-630ofd/Debug/cmTC_53cc5.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/CMakeScratch/TryCompile-630ofd/Debug/cmTC_53cc5.lib" /MACHINE:X64  /machine:x64 /FORCE:PGOREPRO /SOURCELINK:F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\source_link.json cmTC_53cc5.dir\\Debug\\CheckFunctionExists.obj
+        LINK : warning LNK4075: 蹇界暐鈥?INCREMENTAL鈥?鐢变簬鈥?FORCE鈥濊鑼? [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj]
+        LINK : fatal error LNK1181: 鏃犳硶鎵撳紑杈撳叆鏂囦欢鈥減thread.lib鈥?[F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : warning LNK4075: 蹇界暐鈥?INCREMENTAL鈥?鐢变簬鈥?FORCE鈥濊鑼? [F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj]
+        
+        
+        鈥淔:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : fatal error LNK1181: 鏃犳硶鎵撳紑杈撳叆鏂囦欢鈥減thread.lib鈥?[F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\build_user\\CMakeFiles\\CMakeScratch\\TryCompile-630ofd\\cmTC_53cc5.vcxproj]
+        
+            1 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.44
+        
+      exitCode: 1
+...

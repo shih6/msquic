@@ -1,0 +1,20 @@
+^F:\SAVE\BACKUP\GJ\LEECHCORE-MASTER\MSQUIC-2.5.6\BUILD_USER\CMAKEFILES\755DC7692E2BC58E0D8D2A44EEED37C4\MSQUICETW.H.RULE
+setlocal
+mc.exe -um -h F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/inc -r F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/inc F:/save/backup/gj/LeechCore-master/msquic-2.5.6/src/manifest/MsQuicEtw.man
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\SAVE\BACKUP\GJ\LEECHCORE-MASTER\MSQUIC-2.5.6\CMAKELISTS.TXT
+setlocal
+C:\Strawberry\c\bin\cmake.exe -SF:/save/backup/gj/LeechCore-master/msquic-2.5.6 -BF:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user --check-stamp-file F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

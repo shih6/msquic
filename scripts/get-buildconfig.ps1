@@ -34,7 +34,7 @@ param (
     [string]$Platform = "",
 
     [Parameter(Mandatory = $false)]
-    [ValidateSet("schannel", "quictls", "")]
+    [ValidateSet("schannel", "quictls", "stub", "")]
     [string]$Tls = "",
 
     [Parameter(Mandatory = $false)]

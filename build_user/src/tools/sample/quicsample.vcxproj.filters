@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\tools\sample\sample.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\tools\sample\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{03CB7DE1-A9C5-3909-8D97-7EE21DA8DF91}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -132,7 +132,7 @@ param (
     [switch]$Static = $false,
 
     [Parameter(Mandatory = $false)]
-    [ValidateSet("schannel", "quictls")]
+    [ValidateSet("schannel", "quictls", "stub")]
     [string]$Tls = "",
 
     [Parameter(Mandatory = $false)]
@@ -432,6 +432,9 @@ function CMake-Generate {
         $Arguments += " -DQUIC_BUILD_SHARED=off"
     }
     $Arguments += " -DQUIC_TLS_LIB=" + $Tls
+    if ($Tls -eq "stub") {
+        $Arguments += " -DQUIC_API_ENABLE_INSECURE_FEATURES=on"
+    }
     $Arguments += " -DQUIC_OUTPUT_DIR=""$ArtifactsDir"""
 
     if ($IsLinux) {

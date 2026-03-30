@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\bin\winuser\dllmain.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\bin\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\MsQuicEtw_Resource.dir\$(Configuration)\MsQuicEtw.res">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\src\bin\msquic.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{EB82CA88-A6EF-39EF-96FE-F40866DCFAC9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{03CB7DE1-A9C5-3909-8D97-7EE21DA8DF91}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

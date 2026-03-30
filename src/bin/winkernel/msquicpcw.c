@@ -136,7 +136,7 @@ MsQuicPcwStartup(
     };
 
     RtlZeroMemory(&RegInfo, sizeof(RegInfo));
-    RegInfo.Version = PCW_CURRENT_VERSION;
+    RegInfo.Version = PCW_VERSION_1;   // Force v1 for Win10 compatibility
     RegInfo.Name = &Name;
     RegInfo.CounterCount = RTL_NUMBER_OF(Descriptors);
     RegInfo.Counters = (PCW_COUNTER_DESCRIPTOR*)Descriptors;

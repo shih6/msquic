@@ -1,0 +1,355 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{0715CC92-D51A-3104-9428-524048E60557}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <UseInternalMSUniCrtPackage>true</UseInternalMSUniCrtPackage>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>core</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\obj\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">core.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\obj\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">core.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\obj\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">core.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\obj\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">core.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">core</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4206</DisableSpecificWarnings>
+      <EnablePREfast>true</EnablePREfast>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <SDLCheck>true</SDLCheck>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4206</DisableSpecificWarnings>
+      <EnablePREfast>true</EnablePREfast>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SDLCheck>true</SDLCheck>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <WholeProgramOptimization>true</WholeProgramOptimization>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <DisableSpecificWarnings>4206</DisableSpecificWarnings>
+      <EnablePREfast>true</EnablePREfast>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SDLCheck>true</SDLCheck>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <ControlFlowGuard>Guard</ControlFlowGuard>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4206</DisableSpecificWarnings>
+      <EnablePREfast>true</EnablePREfast>
+      <ExceptionHandling>
+      </ExceptionHandling>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard_C>stdc11</LanguageStandard_C>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SDLCheck>true</SDLCheck>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;WIN32_LEAN_AND_MEAN;SECURITY_WIN32;VER_BUILD_ID=0;VER_SUFFIX=-private;VER_GIT_HASH=ac83e946bba303901dd34ff3d1d772e4c4061f1e;QUIC_DISABLE_0RTT_TESTS;QUIC_DISABLE_CHACHA20_TESTS;QUIC_DISABLE_PFX_TESTS;QUIC_EVENTS_STUB;QUIC_LOGS_STUB;QUIC_DISABLE_SHARED_PORT_TESTS;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule F:/save/backup/gj/LeechCore-master/msquic-2.5.6/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+C:\Strawberry\c\bin\cmake.exe -SF:/save/backup/gj/LeechCore-master/msquic-2.5.6 -BF:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user --check-stamp-file F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule F:/save/backup/gj/LeechCore-master/msquic-2.5.6/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+C:\Strawberry\c\bin\cmake.exe -SF:/save/backup/gj/LeechCore-master/msquic-2.5.6 -BF:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user --check-stamp-file F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule F:/save/backup/gj/LeechCore-master/msquic-2.5.6/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+C:\Strawberry\c\bin\cmake.exe -SF:/save/backup/gj/LeechCore-master/msquic-2.5.6 -BF:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user --check-stamp-file F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule F:/save/backup/gj/LeechCore-master/msquic-2.5.6/src/core/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+C:\Strawberry\c\bin\cmake.exe -SF:/save/backup/gj/LeechCore-master/msquic-2.5.6 -BF:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user --check-stamp-file F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/src/core/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\src\core\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\ack_tracker.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\api.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\binding.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\configuration.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\congestion_control.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\connection.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\connection_pool.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\crypto.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\crypto_tls.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\cubic.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\bbr.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\datagram.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\frame.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\partition.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\library.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\listener.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\lookup.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\loss_detection.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\mtu_discovery.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\operation.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\packet.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\packet_builder.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\packet_space.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\path.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\range.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\recv_buffer.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\registration.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\send.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\send_buffer.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\sent_packet_metadata.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\settings.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream_recv.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream_send.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream_set.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\timer_wheel.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\worker.c" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\version_neg.c" />
+    <ClInclude Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\operation.h" />
+    <ClInclude Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream.h" />
+    <ClInclude Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\connection.h" />
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\sliding_window_extremum.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\build_user\ZERO_CHECK.vcxproj">
+      <Project>{3E32D5A8-AF7E-3417-967A-471AF25AE894}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

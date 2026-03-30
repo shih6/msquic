@@ -1,0 +1,25 @@
+{
+"documents": {
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\*" : "https://raw.githubusercontent.com/microsoft/msquic/ac83e946bba303901dd34ff3d1d772e4c4061f1e/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\clog\\*" : "https://raw.githubusercontent.com/microsoft/CLOG/f13417108b0f77260baec4784cf104fb9aff7576/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\googletest\\*" : "https://raw.githubusercontent.com/google/googletest/90a41521142c978131f38c6da07b4eb96a9f1ff6/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\*" : "https://raw.githubusercontent.com/quictls/openssl/ff36838bb69801cad56823159a036977bcbe5c75/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\gost-engine\\*" : "https://raw.githubusercontent.com/gost-engine/engine/2a8a5e0ecaa3e3d6f4ec722a49aa72476755c2b7/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\gost-engine\\libprov\\*" : "https://raw.githubusercontent.com/provider-corner/libprov/8a126e09547630ef900177625626b6156052f0ee/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\krb5\\*" : "https://raw.githubusercontent.com/krb5/krb5/784c38f50e70a739400cdd3f2620bac2e2788e6c/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\oqs-provider\\*" : "https://raw.githubusercontent.com/open-quantum-safe/oqs-provider/3f3d8a8cf331c73a26fe93a598273997cb54eb4f/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\pyca-cryptography\\*" : "https://raw.githubusercontent.com/pyca/cryptography/7e33b0e7739d633c77b8c478620167f693ed13f4/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\python-ecdsa\\*" : "https://raw.githubusercontent.com/tlsfuzzer/python-ecdsa/4de8d5bf89089d1140eb99aa5d7eb2dc8e6337b6/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\tlsfuzzer\\*" : "https://raw.githubusercontent.com/tlsfuzzer/tlsfuzzer/dbd56c149072e656ca8d6a43a59588f3e7513da2/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\tlslite-ng\\*" : "https://raw.githubusercontent.com/tlsfuzzer/tlslite-ng/771e9f59d639dbb0e2fa8e646c8e588405d3903e/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\quictls\\wycheproof\\*" : "https://raw.githubusercontent.com/google/wycheproof/2196000605e45d91097147c9c71f26b72af58003/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\xdp-for-windows\\*" : "https://raw.githubusercontent.com/microsoft/xdp-for-windows/f23b1fb4d492d9c20bcd7767bba2278f94355df8/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\xdp-for-windows\\submodules\\cxplat\\*" : "https://raw.githubusercontent.com/microsoft/cxplat/eec6b425111724f41c6abb86d99dafef05502dc5/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\xdp-for-windows\\submodules\\cxplat\\submodules\\googletest\\*" : "https://raw.githubusercontent.com/google/googletest/35d0c365609296fa4730d62057c487e3cfa030ff/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\xdp-for-windows\\submodules\\cxplat\\submodules\\undocked\\*" : "https://raw.githubusercontent.com/microsoft/undocked/d2721ee8bede0a14251304d66b96fea39a74a948/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\xdp-for-windows\\submodules\\ndis-driver-library\\*" : "https://raw.githubusercontent.com/microsoft/ndis-driver-library/3b0f7fd23b5f75f38b6cb610598002a0b1e2567f/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\xdp-for-windows\\submodules\\net-offloads\\*" : "https://raw.githubusercontent.com/microsoft/net-offloads/d1427d543c6bfb7a19d5e876abac4dcb785607b0/*",
+"F:\\save\\backup\\gj\\LeechCore-master\\msquic-2.5.6\\submodules\\xdp-for-windows\\submodules\\wil\\*" : "https://raw.githubusercontent.com/microsoft/wil/27d66a24b55a2f7baf91c06c196ba1a2d256c2db/*"
+}
+}
+

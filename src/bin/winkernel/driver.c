@@ -103,7 +103,12 @@ Return Value:
     // delay load) because we need to be able to query performance counters at
     // any time, even if there hasn't been a call to MsQuicOpenVersion yet.
     //
+    DbgPrintEx(DPFLTR_IHVNETWORK_ID, DPFLTR_ERROR_LEVEL,
+        "[msquic] DriverEntry: starting\n");
+
     MsQuicLibraryLoad();
+    DbgPrintEx(DPFLTR_IHVNETWORK_ID, DPFLTR_ERROR_LEVEL,
+        "[msquic] DriverEntry: MsQuicLibraryLoad done\n");
 
     //
     // Create the WdfDriver Object.
@@ -120,26 +125,34 @@ Return Value:
             WDF_NO_OBJECT_ATTRIBUTES,
             &Config,
             &Driver);
+    DbgPrintEx(DPFLTR_IHVNETWORK_ID, DPFLTR_ERROR_LEVEL,
+        "[msquic] DriverEntry: WdfDriverCreate -> 0x%08X\n", Status);
     if (!NT_SUCCESS(Status)) {
-        QuicTraceEvent(
-            LibraryErrorStatus,
-            "[ lib] ERROR, %u, %s.",
-            Status,
-            "WdfDriverCreate");
         goto Error;
     }
 
     Status = MsQuicPcwStartup();
+    DbgPrintEx(DPFLTR_IHVNETWORK_ID, DPFLTR_ERROR_LEVEL,
+        "[msquic] DriverEntry: MsQuicPcwStartup -> 0x%08X\n", Status);
     if (!NT_SUCCESS(Status)) {
-        goto Error;
+        //
+        // Non-fatal: performance counters are optional.
+        // May fail on Win10 if built with Win11 SDK (PCW v2 unsupported).
+        //
+        Status = STATUS_SUCCESS;
     }
 
     Status = MsQuicRegisterNmrProvider();
+    DbgPrintEx(DPFLTR_IHVNETWORK_ID, DPFLTR_ERROR_LEVEL,
+        "[msquic] DriverEntry: MsQuicRegisterNmrProvider -> 0x%08X\n", Status);
     if (!NT_SUCCESS(Status)) {
         goto Error;
     }
 
 Error:
+
+    DbgPrintEx(DPFLTR_IHVNETWORK_ID, DPFLTR_ERROR_LEVEL,
+        "[msquic] DriverEntry: returning 0x%08X\n", Status);
 
     if (!NT_SUCCESS(Status)) {
         MsQuicLibraryUnload();

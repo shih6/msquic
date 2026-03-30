@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\ack_tracker.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\api.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\binding.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\configuration.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\congestion_control.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\connection.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\connection_pool.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\crypto.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\crypto_tls.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\cubic.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\bbr.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\datagram.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\frame.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\partition.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\library.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\listener.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\lookup.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\loss_detection.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\mtu_discovery.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\operation.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\packet.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\packet_builder.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\packet_space.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\path.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\range.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\recv_buffer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\registration.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\send.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\send_buffer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\sent_packet_metadata.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\settings.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream_recv.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream_send.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream_set.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\timer_wheel.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\worker.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\version_neg.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\sliding_window_extremum.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\operation.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\stream.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\connection.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="F:\save\backup\gj\LeechCore-master\msquic-2.5.6\src\core\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{2AE236BA-6F1F-341A-AC67-7E77042DFD07}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{03CB7DE1-A9C5-3909-8D97-7EE21DA8DF91}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

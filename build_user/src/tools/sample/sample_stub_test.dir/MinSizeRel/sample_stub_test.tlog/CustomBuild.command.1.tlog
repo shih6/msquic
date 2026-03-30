@@ -1,0 +1,10 @@
+^F:\SAVE\BACKUP\GJ\LEECHCORE-MASTER\MSQUIC-2.5.6\SRC\TOOLS\SAMPLE\CMAKELISTS.TXT
+setlocal
+C:\Strawberry\c\bin\cmake.exe -SF:/save/backup/gj/LeechCore-master/msquic-2.5.6 -BF:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user --check-stamp-file F:/save/backup/gj/LeechCore-master/msquic-2.5.6/build_user/src/tools/sample/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
